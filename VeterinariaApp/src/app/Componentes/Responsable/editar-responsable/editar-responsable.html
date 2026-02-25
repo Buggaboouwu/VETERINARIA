@@ -1,0 +1,28 @@
+<div class="container">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2><i class="bi bi-pencil"></i> Editar Responsable</h2>
+    <button class="btn btn-secondary" (click)="cancelar()">
+      <i class="bi bi-arrow-left"></i> Regresar
+    </button>
+  </div>
+
+  <div class="card shadow">
+    <div class="card-body">
+      <div class="mb-3">
+        <label class="form-label">Nombre</label>
+        <input type="text" class="form-control" [(ngModel)]="responsable.nombre" placeholder="Nombre">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Contacto</label>
+        <input type="number" class="form-control" [(ngModel)]="responsable.contacto" placeholder="Contacto">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Veterinaria ID</label>
+        <input type="number" class="form-control" [(ngModel)]="responsable.veterinariaId" placeholder="ID de Veterinaria">
+      </div>
+      <button class="btn btn-warning" (click)="editar()">
+        <i class="bi bi-save"></i> Actualizar
+      </button>
+    </div>
+  </div>
+</div>

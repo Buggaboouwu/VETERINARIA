@@ -1,0 +1,52 @@
+package com.Veterinaria.Service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Sort;
+import org.springframework.stereotype.Service;
+
+import com.Veterinaria.DTOs.ClienteDTO;
+import com.Veterinaria.Entity.Veterinaria;
+import com.Veterinaria.FeignConfig.ClienteFeignConfig;
+import com.Veterinaria.Repository.VeterinariaRepository;
+
+@Service
+public class VeterinariaService {
+	
+	@Autowired
+    private VeterinariaRepository repo;
+
+    public List<Veterinaria> listar() {
+        return repo.findAll(Sort.by(Sort.Direction.ASC, "nombre"));
+    }
+
+    public void guardar(Veterinaria veterinaria) {
+        repo.save(veterinaria);
+    }
+
+    public void editar(Veterinaria veterinaria) {
+        repo.save(veterinaria);
+    }
+
+    public void eliminar(int idVeterinaria) {
+        repo.deleteById(idVeterinaria);
+    }
+
+    public Veterinaria buscar(int idVeterinaria) {
+        return repo.findById(idVeterinaria).orElse(null);
+    }
+
+    public boolean existeNombre(String nombre) {
+        return repo.existsByNombre(nombre);
+    }
+
+    public boolean existeTelefono(Long telefono) {
+        return repo.existsByTelefono(telefono);
+    }
+    
+    public List<ClienteDTO> listarClientes(int veterinariaId) {
+        return ClienteFeignConfig.listarPorVeterinaria(veterinariaId);
+
+}
+}

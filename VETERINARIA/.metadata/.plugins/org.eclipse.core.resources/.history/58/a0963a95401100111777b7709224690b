@@ -1,0 +1,5 @@
+package com.Mascotas.Repository;
+
+public interface MascotaRepository {
+
+}

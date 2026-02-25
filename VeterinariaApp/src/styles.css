@@ -1,0 +1,54 @@
+body {
+  background-color: #fff0f5;
+}
+
+.navbar {
+  background-color: #f8a5c2 !important;
+}
+
+.navbar-brand, .nav-link {
+  color: #6d1f3e !important;
+}
+
+.card-header {
+  background-color: #f8a5c2 !important;
+  color: #6d1f3e;
+}
+
+.btn-primary {
+  background-color: #ffb4dd !important;
+  border-color: hsl(327, 100%, 85%) !important;
+}
+
+.btn-warning {
+  background-color: #f48fb1 !important;
+  border-color: #f48fb1 !important;
+}
+
+.table-dark {
+  background-color: #ffc7e6 !important;
+}
+
+thead.table-dark th {
+  background-color: #f899bf !important;
+}
+.btn-success {
+  background-color: #c8e6c9 !important;
+  border-color: #a5d6a7 !important;
+  color: #2e7d32 !important;
+}
+
+.btn-success:hover {
+  background-color: #a5d6a7 !important;
+  border-color: #81c784 !important;
+}
+.btn-info {
+  background-color: #e1f5fe !important;
+  border-color: #b3e5fc !important;
+  color: #0277bd !important;
+}
+
+.btn-info:hover {
+  background-color: #b3e5fc !important;
+  border-color: #81d4fa !important;
+}

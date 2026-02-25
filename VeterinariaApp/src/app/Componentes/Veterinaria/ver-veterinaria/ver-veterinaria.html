@@ -1,0 +1,79 @@
+<div class="container mt-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2><i class="bi bi-building"></i> {{ veterinaria.nombre }}</h2>
+    <button class="btn btn-secondary" (click)="regresar()">
+      <i class="bi bi-arrow-left"></i> Regresar
+    </button>
+  </div>
+
+  <div class="card shadow mb-4">
+    <div class="card-body">
+      <p><i class="bi bi-geo-alt"></i> <strong>Dirección:</strong> {{ veterinaria.direccion }}</p>
+      <p><i class="bi bi-telephone"></i> <strong>Teléfono:</strong> {{ veterinaria.telefono }}</p>
+    </div>
+  </div>
+
+  <h4><i class="bi bi-people"></i> Clientes</h4>
+  <table class="table table-striped table-bordered mb-4">
+    <thead class="table-dark">
+      <tr><th>#</th>
+        <th>Nombre</th>
+        <th>Dirección</th>
+        <th>Contacto</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (c of clientes; track c.idCliente) {
+      <tr>
+        <td>{{ c.idCliente }}</td>
+        <td>{{ c.nombre }}</td>
+        <td>{{ c.direccion }}</td>
+        <td>{{ c.contacto }}</td>
+      </tr>
+      }
+    </tbody>
+  </table>
+
+  <h4><i class="bi bi-person-badge"></i> Responsables</h4>
+  <table class="table table-striped table-bordered mb-4">
+    <thead class="table-dark">
+      <tr><th>#</th>
+        <th>Nombre</th>
+        <th>Contacto</th></tr>
+    </thead>
+    <tbody>
+      @for (r of responsables; track r.idResponsable) {
+      <tr>
+        <td>{{ r.idResponsable }}</td>
+        <td>{{ r.nombre }}</td>
+        <td>{{ r.contacto }}</td>
+      </tr>
+      }
+    </tbody>
+  </table>
+
+  <h4><i class="bi bi-heart"></i> Mascotas</h4>
+  <table class="table table-striped table-bordered">
+    <thead class="table-dark">
+      <tr><th>#</th><th>Nombre</th>
+        <th>Raza</th><th>Edad</th>
+        <th>Razón Cita</th>
+        <th>Cliente</th>
+        
+        <th>Responsable</th></tr>
+    </thead>
+    <tbody>
+      @for (m of mascotas; track m.idMascota) {
+      <tr>
+        <td>{{ m.idMascota }}</td>
+        <td>{{ m.nombre }}</td>
+        <td>{{ m.raza }}</td>
+        <td>{{ m.edad }}</td>
+        <td>{{ m.razonCita }}</td>
+        <td>{{ m.cliente?.nombre }}</td>
+        <td>{{ m.responsable?.nombre }}</td>
+      </tr>
+      }
+    </tbody>
+  </table>
+</div>

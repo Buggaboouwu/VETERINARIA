@@ -1,0 +1,9 @@
+package com.Mascotas.Controller;
+
+
+@RestController
+@RequestMapping(path = "/mascota")
+@CrossOrigin
+public class MascotaController {
+
+}

@@ -1,0 +1,5 @@
+package com.Veterinaria.Repository;
+
+public interface VeterinariaRepository {
+
+}

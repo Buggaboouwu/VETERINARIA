@@ -1,0 +1,5 @@
+package com.Cliente.Repository;
+
+public interface ClienteRepository {
+
+}

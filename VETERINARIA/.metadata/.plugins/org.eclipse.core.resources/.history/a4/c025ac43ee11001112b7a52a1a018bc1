@@ -1,0 +1,5 @@
+package com.Veterinaria.DTOs;
+
+public class MascotaDTO {
+
+}

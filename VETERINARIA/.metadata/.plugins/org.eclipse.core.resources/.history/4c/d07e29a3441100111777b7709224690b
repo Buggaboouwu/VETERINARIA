@@ -1,0 +1,5 @@
+package com.Gateway;
+
+public class CorsConfig {
+
+}
